@@ -1,0 +1,5 @@
+chromadb
+numpy
+openai>=1.0.0
+pydantic>=2.0.0
+sentence_transformers

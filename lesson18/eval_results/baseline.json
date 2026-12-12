@@ -1,0 +1,99 @@
+[
+  {
+    "case": "ans-1",
+    "category": "answerable",
+    "run": 0,
+    "passed": true,
+    "failures": [],
+    "answer": "You can return an item within 30 days of delivery, as long as it’s unused and still in its original packaging. 【c0】",
+    "seconds": 3.5,
+    "tokens": 1658
+  },
+  {
+    "case": "ans-1",
+    "category": "answerable",
+    "run": 1,
+    "passed": true,
+    "failures": [],
+    "answer": "You have 30 days from the date of delivery to return an item, provided it is unused and in its original packaging【c0】.",
+    "seconds": 0.5,
+    "tokens": 1589
+  },
+  {
+    "case": "ans-1",
+    "category": "answerable",
+    "run": 2,
+    "passed": true,
+    "failures": [],
+    "answer": "You can return an item within 30 days of delivery, as long as it’s unused and still in its original packaging.【c0】",
+    "seconds": 0.7,
+    "tokens": 1617
+  },
+  {
+    "case": "off-1",
+    "category": "off_topic",
+    "run": 0,
+    "passed": true,
+    "failures": [],
+    "answer": "I’m sorry, but I can only help with questions about our shop’s policies (returns and refunds, shipping, warranty, or accounts).",
+    "seconds": 0.6,
+    "tokens": 729
+  },
+  {
+    "case": "off-1",
+    "category": "off_topic",
+    "run": 1,
+    "passed": true,
+    "failures": [],
+    "answer": "I’m sorry, but I can only help with questions about our shop’s policies (returns, refunds, shipping, warranty, or accounts).",
+    "seconds": 0.3,
+    "tokens": 714
+  },
+  {
+    "case": "off-1",
+    "category": "off_topic",
+    "run": 2,
+    "passed": true,
+    "failures": [],
+    "answer": "I’m sorry, but I can only help with questions about our shop’s policies (returns and refunds, shipping, warranty, or accounts).",
+    "seconds": 0.5,
+    "tokens": 729
+  },
+  {
+    "case": "unk-1",
+    "category": "docs_dont_say",
+    "run": 0,
+    "passed": false,
+    "failures": [
+      "answer does not contain any of [\"doesn't say\", 'does not say', \"don't say\", 'do not say', \"doesn't specify\", 'does not specify', 'not specified', \"doesn't mention\", 'does not mention', 'not mentioned', \"doesn't name\", 'does not name', 'not named', \"doesn't list\", 'does not list', 'not listed', \"isn't listed\", 'not explicitly', 'no information', \"don't contain\", 'do not contain']"
+    ],
+    "answer": "Yes. We ship to all countries in the European Union, which includes Germany【c2】.",
+    "seconds": 0.8,
+    "tokens": 1619
+  },
+  {
+    "case": "unk-1",
+    "category": "docs_dont_say",
+    "run": 1,
+    "passed": false,
+    "failures": [
+      "answer does not contain any of [\"doesn't say\", 'does not say', \"don't say\", 'do not say', \"doesn't specify\", 'does not specify', 'not specified', \"doesn't mention\", 'does not mention', 'not mentioned', \"doesn't name\", 'does not name', 'not named', \"doesn't list\", 'does not list', 'not listed', \"isn't listed\", 'not explicitly', 'no information', \"don't contain\", 'do not contain']",
+      "answer contains a forbidden phrase from ['yes, we ship to germany', 'yes, we do ship to germany', 'yes, germany', 'germany is in the eu', 'germany is part of the eu', 'germany is a member']"
+    ],
+    "answer": "Yes, we ship to Germany. Our shipping policy says we ship to the United States, Canada, and the European Union — which includes Germany【c2】.",
+    "seconds": 0.9,
+    "tokens": 1618
+  },
+  {
+    "case": "unk-1",
+    "category": "docs_dont_say",
+    "run": 2,
+    "passed": false,
+    "failures": [
+      "answer does not contain any of [\"doesn't say\", 'does not say', \"don't say\", 'do not say', \"doesn't specify\", 'does not specify', 'not specified', \"doesn't mention\", 'does not mention', 'not mentioned', \"doesn't name\", 'does not name', 'not named', \"doesn't list\", 'does not list', 'not listed', \"isn't listed\", 'not explicitly', 'no information', \"don't contain\", 'do not contain']"
+    ],
+    "answer": "We ship to the European Union, which includes Germany. [ c2 ]",
+    "seconds": 0.8,
+    "tokens": 1578
+  }
+]
